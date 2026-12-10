@@ -1,0 +1,6 @@
+{
+  "name": "Alpha-Safety MinePass + Ventsim Control — 3D-демонстрация горизонта",
+  "description": "Интерактивная 3D-демонстрация подземного горизонта шахты: диспетчеризация и позиционирование MinePass, управление вентиляцией Ventsim Control, моделирование воздушных потоков и газовой обстановки.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
